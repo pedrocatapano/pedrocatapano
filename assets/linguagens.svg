@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="231" viewBox="0 0 620 231" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="129" viewBox="0 0 620 161" role="img" aria-labelledby="title description">
 <title id="title">Linguagens mais usadas</title><desc id="description">Distribuição do código: TypeScript 67,0%; Python 14,2%; CSS 7,3%; PLpgSQL 6,4%; HTML 3,3%; JavaScript 1,8%.</desc>
-<rect x="0.5" y="0.5" width="619" height="230" rx="18" fill="#111A2A" stroke="#32435C"/>
+<rect x="0.5" y="0.5" width="619" height="160" rx="18" fill="#111A2A" stroke="#32435C"/>
 <defs><clipPath id="bar"><rect x="28" y="92" width="564" height="10" rx="5"/></clipPath></defs>
-<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<text x="28" y="45" fill="#F4F7FF" font-size="24" font-weight="700">Linguagens mais usadas</text>
-<text x="28" y="70" fill="#AFBDD1" font-size="14">5 repositórios públicos · proporção por volume de código</text>
+<g transform="translate(0 -70)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <g clip-path="url(#bar)"><rect x="28.00000" y="92" width="377.85508" height="10" fill="#57A5FF"/>
 <rect x="405.85508" y="92" width="80.21284" height="10" fill="#F6CB62"/>
 <rect x="486.06792" y="92" width="41.12544" height="10" fill="#B29AFF"/>
