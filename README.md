@@ -5,21 +5,7 @@
 
 Sou formado em Análise e Desenvolvimento de Sistemas e busco uma oportunidade júnior em engenharia de software ou análise de negócios (BA). Tenho interesse especial em levantamento de requisitos, definição de regras de negócio e desenvolvimento de APIs.
 
-## [4lytics](https://github.com/pedrocatapano/4lytics) — análise de tráfego e conversões
-
-Desenvolvi o SDK de coleta e as APIs em **TypeScript**, o painel em **React** e os relatórios em **PostgreSQL**. No painel, dá para comparar campanhas e ver em que etapa de um funil as visitas param.
-
-**Quando o início de um período de teste conta como conversão?**
-
-| Do requisito ao teste | Exemplo no projeto |
-| --- | --- |
-| [Regra de negócio](https://github.com/pedrocatapano/4lytics/blob/25d5309de731216936be65edcee6dc34b35d94d8/docs/metas.md#contagem) | O site informa que o período de teste começou. A sessão só conta como conversão depois que o proprietário verifica e confirma o resultado. |
-| [Critério de aceitação](https://github.com/pedrocatapano/4lytics/blob/25d5309de731216936be65edcee6dc34b35d94d8/tests/goals.test.ts#L90-L101) | Um usuário com acesso de leitura pode consultar o funil. Se tentar confirmar um resultado, a API deve responder com HTTP 403. |
-| [Implementação](https://github.com/pedrocatapano/4lytics/blob/25d5309de731216936be65edcee6dc34b35d94d8/services/admin/goals.ts#L95-L130) | A API verifica a permissão, valida o recibo e registra a confirmação na auditoria. |
-
-[Abrir o funil sem cadastro](https://pedrocatapano.github.io/4lytics/#metas) · [Ver teste com Playwright](https://github.com/pedrocatapano/4lytics/blob/25d5309de731216936be65edcee6dc34b35d94d8/tests/dashboard/goals.e2e.ts)
-
-## Outros projetos
+## Projetos
 
 | Projeto | O que desenvolvi | Experimentar |
 | --- | --- | --- |
